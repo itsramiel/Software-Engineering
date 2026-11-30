@@ -8,6 +8,7 @@
 - [UI Evidence](skills/general/ui-evidence): covers choosing screenshots or video as evidence of UI work.
 - [Report](skills/general/report): reports a target as it is.
 - [RCA](skills/general/rca): performs a root cause analysis on a target.
+- [Step Back](skills/general/step-back): says how a target should ideally behave, once its cause is known.
 - [Plan Review](skills/general/plan-review): reviews a plan before implementation.
 - [Explain From Scratch](skills/general/explain-from-scratch): explains a target from scratch.
 - [Grilling](skills/general/grilling): interviews the user about a plan in rounds of questions (forked from [mattpocock/skills](https://github.com/mattpocock/skills)).
