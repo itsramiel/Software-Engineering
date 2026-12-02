@@ -1,6 +1,6 @@
 ---
 name: writing-documentation
-description: Provides guidelines on how to write technical documentation. Use whenever writing technical documentation, software comments, commits, PR description, plans, technical replies, etc.
+description: Provides guidelines on how to write technical documentation. Use whenever writing technical documentation, software comments, commits, PR descriptions, plans, or technical replies, including a draft of any of these proposed inside a reply or question.
 ---
 
 This style guide provides editorial guidelines for writing clear and consistent technical documentation for an audience of software developers and other technical practitioners.
