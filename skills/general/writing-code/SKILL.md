@@ -59,6 +59,7 @@ All code written must adhere to the following rules
 **Describe only what the comment sits on**:
 
 - A comment may describe only the code it sits on — what it is, does, or means. Never what's done with it, what happens to it later, or how another unit works; that belongs where that code lives.
+- Never comment on code that isn't there.
 - A value (data, event, enum, constant, parameter) has no behavior — state what each part means, not its journey through the system.
 
 **Unobvious Why**:
@@ -81,7 +82,7 @@ All code written must adhere to the following rules
 **Don't comment the making-of**:
 
 - Leave out the circumstances that produced the code, such as the question that prompted it or what the author had to learn along the way, because the reader sees only the code as it stands.
-- Don't describe what the code used to be or how it changed. If an old approach is a trap someone might bring back, warn against it as a rule about the code as it stands.
+- Don't describe what the code used to be or how it changed. If an old approach is a trap a reader could bring back, put the warning on the code that would change, and phrase it as a rule about that code.
 - Don't reference the work that produced the code: plans, specs, task lists, steps, phases. A link to a source that explains why the code is this way, such as a bug report, an upstream issue, or a discussion, is welcome.
 - Judge what needs saying against the code's audience — a competent engineer in this stack — not against whoever raised the point that led to the change.
 - Test: would the comment make sense to, and help, a reader who knows nothing of how the code came to be? If no, cut it.
