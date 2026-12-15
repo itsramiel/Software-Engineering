@@ -15,6 +15,7 @@
 - [Explain From Scratch](skills/general/explain-from-scratch): explains a target from scratch.
 - [Grilling](skills/general/grilling): interviews the user about a plan in rounds of questions (forked from [mattpocock/skills](https://github.com/mattpocock/skills)).
 - [Grill Me](skills/general/grill-me): starts a grilling session on request (forked from [mattpocock/skills](https://github.com/mattpocock/skills)).
+- [Show Me](skills/general/show-me): shows the current topic as visuals that display in a terminal (forked from [humanlayer/skills](https://github.com/humanlayer/skills)).
 
 ## Android
 
