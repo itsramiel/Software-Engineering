@@ -1,10 +1,12 @@
 ---
 name: show-me
-description: Help the user understand the current topic visually with concise diagrams, code-shape sketches, and focused HTML artifacts.
+description: Help the user understand the current topic visually with concise text diagrams and code-shape sketches that display in a terminal.
 disable-model-invocation: true
 ---
 
 Help the user understand the current topic of conversation visually. Skip the preamble and keep prose brief. Pick the smallest view that makes the key point clear.
+
+The user reads your answer in a terminal, which displays only plain text and Markdown. Draw every visual as text: a fenced code block, a `diff` or a table. Mermaid, HTML, images and SVG don't display there.
 
 - Show logic or an algorithm as pseudocode:
 
@@ -44,16 +46,14 @@ src/
 └── transport/      # sends API requests
 ```
 
-- Show component interaction, control flow, or data flow with Mermaid:
+- Show component interaction, control flow, or data flow as a text diagram, with boxes and arrows for structure and lanes for sequences:
 
-```mermaid
-sequenceDiagram
-    participant User
-    participant UI
-    participant Daemon
-    User->>UI: choose command
-    UI->>Daemon: send expanded prompt
-    Daemon-->>UI: stream result
+```text
+User                   UI                        Daemon
+  │                     │                           │
+  │── choose command ──▶│                           │
+  │                     │── send expanded prompt ──▶│
+  │                     │◀───── stream result ──────│
 ```
 
 - Use `diff` when the point is what changes and the surrounding shape already exists. Match the diff shape to the topic.
@@ -115,11 +115,7 @@ function expandSkill(command: string): string {
 }
 ```
 
-- For a visual UI, layout, state comparison, or concept too dense for Mermaid, write one focused HTML file — a diagram, an infographic, or a short slide deck, whichever fits the point. Match the product's colors, type, spacing, and components; use real labels and data; support desktop and mobile. Then open it for the user:
-
-```
-Bash(open path/to/show-me-{description}.html)
-```
+- Show a visual UI or layout as a text wireframe, a state comparison as a table or a `diff`, and split a concept too dense for one diagram into several small ones.
 
 ### guidance
 
