@@ -29,3 +29,4 @@
 ## GitHub
 
 - [gh Attachments](skills/github/gh-attachments): attaches images and videos to issues, PRs and comments with `gh`.
+- [PR](skills/github/pr): covers writing PR descriptions.
