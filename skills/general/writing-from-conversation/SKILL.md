@@ -12,6 +12,7 @@ The reader is a cold reader: they see only the output, never the conversation be
 3. **Check contrast words.** Words such as "including", "also", "still", "actually", "instead of" and "not X" answer a claim. Keep one only when a cold reader would hold that claim without the conversation.
 4. **Use the reader's terms.** Replace labels the conversation coined, such as "option B", "Q3" or "the gap above", with what they stand for.
 5. **Name a rejected option only when a cold reader would propose it.** State it as a decision with its reason.
+6. **Quote what you refer to.** When the text refers to words written elsewhere, such as a comment, a doc or a rule, quote those words. When it answers several points, quote each point in a block quote, using the shortest excerpt that identifies it, and answer below it.
 
 ## Check
 
