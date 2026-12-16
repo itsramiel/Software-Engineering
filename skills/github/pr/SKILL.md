@@ -8,9 +8,15 @@ Write the PR description from this template. Fill a section only from what the c
 ```markdown
 ## Summary
 
+<visual>
+
 ## Why
 
+<visual>
+
 ## Approach
+
+<visual>
 
 ## Tests
 
@@ -21,7 +27,7 @@ Closes #<issue>
 
 Skip the preamble. Cut any sentence that the title or the diff already tells the reviewer. Write the prose with the writing-documentation and writing-from-conversation skills.
 
-When a visual makes a point in Summary, Why or Approach clearer, draw it with the visualizing skill.
+Open Summary with a visual of the change at a glance. Open Why and Approach each with a visual unless the prose alone makes the point as clearly. Give each visual its own point, and draw it with the visualizing skill as the smallest view that makes that point clear.
 
 ## Sections
 
@@ -33,6 +39,6 @@ When a visual makes a point in Summary, Why or Approach clearer, draw it with th
 
 **Tests**: the behaviors the tests check, one bullet per behavior, each written as what the change's user sees happen. Several tests can cover one behavior. The user is whoever the change serves: the end user of an app, the caller of a library, the agent or person running a skill.
 
-**Evidence**: how you checked that the change works, such as screenshots, video or CLI output. Show only what the reviewer has no other way to see; a passing CI check, for example, already shows on the PR. When the change alters existing behavior, show a short before and after. For a new behavior, the after is enough. Choose between screenshot and video with the ui-evidence skill, and upload them with the gh-attachments skill.
+**Evidence**: how you checked that the change works, such as screenshots, video or CLI output. Show only what the reviewer has no other way to see; a passing CI check, for example, already shows on the PR. When the change alters what the user sees happen, show a short before and after. For a behavior with no earlier form, the after is enough. Choose between screenshot and video with the ui-evidence skill, and upload them with the gh-attachments skill.
 
 **Closes**: end with `Closes #<issue>` when the PR resolves an issue.
