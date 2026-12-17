@@ -10,7 +10,8 @@ This style guide provides editorial guidelines for writing clear and consistent 
 [Active Voice](#active-voice)\
 [Avoid excessive claims](#avoid-excessive-claims)\
 [Timeless documentation](#timeless-documentation)\
-[Write edits as the current state](#write-edits-as-the-current-state)
+[Write edits as the current state](#write-edits-as-the-current-state)\
+[One idea per paragraph](#one-idea-per-paragraph)
 
 ## Anthropomorphism
 
@@ -110,3 +111,21 @@ Not recommended: The function actually returns the first match.
 
 Recommended: `save()` doesn't write to disk. Call `sync()` before the process exits.\
 Not recommended: `save()` no longer writes to disk.
+
+## One idea per paragraph
+
+Give each paragraph one controlling idea. Every sentence in the paragraph supports that idea. When a sentence starts a new point, start a new paragraph. A paragraph that mixes ideas hides where one point ends and the next begins.
+
+Open the paragraph with a sentence that states its idea. Skip this when the paragraph is a single sentence, or when it continues the idea of the paragraph before it.
+
+Recommended:
+
+> The cache keeps responses for 5 minutes to keep load on the API low.
+>
+> Users may see stale data after an edit. To prevent this, every write clears its entry.
+>
+> `CACHE_TTL` sets the lifetime and also controls the background refresh.
+
+Not recommended:
+
+> The cache stores responses for 5 minutes, which keeps load on the API low, though this means users may see stale data after an edit, so we clear the entry on every write, and the TTL can be changed through `CACHE_TTL`, which also controls the background refresh.
