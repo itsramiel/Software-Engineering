@@ -1,6 +1,6 @@
 ---
 name: writing-from-conversation
-description: Writes for a cold reader who never saw the conversation. Use when writing text from a conversation for a reader outside it, such as an issue, PR body, commit, summary, doc, message, or a brief for another agent, including a draft proposed inside a reply or question.
+description: "Writes for a cold reader who never saw the conversation. Use whenever drafting text read outside this chat, by anyone including the user later: anything posted, committed or saved to a file, or a draft of it shown in a reply. Load it even when another skill already gives rules for the text, as it adds to them."
 ---
 
 The reader is a cold reader: they see only the output, never the conversation behind it. Write so the output stands on its own.

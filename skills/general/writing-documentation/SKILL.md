@@ -1,6 +1,6 @@
 ---
 name: writing-documentation
-description: Provides guidelines for writing technical text. Use whenever writing text that lasts or that readers outside the conversation see, such as docs, code comments, commits, PR descriptions, issues, or plans, including a draft of any of these proposed inside a reply or question.
+description: "Provides guidelines for writing technical text. Use whenever drafting text read outside this chat, by anyone including the user later: anything posted, committed or saved to a file, or a draft of it shown in a reply. Load it even when another skill already gives rules for the text, as it adds to them."
 ---
 
 This style guide provides editorial guidelines for writing clear and consistent technical documentation for an audience of software developers and other technical practitioners.
