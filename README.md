@@ -12,6 +12,7 @@
 - [Step Back](skills/general/step-back): says how a target should ideally behave, once its cause is known.
 - [Plan Review](skills/general/plan-review): reviews a plan at one level: approach, design or implementation.
 - [Plan Level](skills/general/plan-level): defines the levels of a technical plan: approach, design and implementation.
+- [Plan Tests](skills/general/plan-tests): turns a plan into drafted tests: behaviors, then cases, then code.
 - [Explain From Scratch](skills/general/explain-from-scratch): explains a target from scratch.
 - [Grilling](skills/general/grilling): interviews the user about a plan in rounds of questions (forked from [mattpocock/skills](https://github.com/mattpocock/skills)).
 - [Grill Me](skills/general/grill-me): starts a grilling session on request (forked from [mattpocock/skills](https://github.com/mattpocock/skills)).
