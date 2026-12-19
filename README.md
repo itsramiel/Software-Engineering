@@ -1,5 +1,9 @@
 # Software Engineering
 
+## Global Rules
+
+- [Global CLAUDE.md](claude-md): the source of `~/.claude/CLAUDE.md`, with rules for every project.
+
 ## General
 
 - [Writing Code](skills/general/writing-code): covers writing code standards.
