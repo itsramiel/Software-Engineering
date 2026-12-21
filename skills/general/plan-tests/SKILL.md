@@ -30,7 +30,7 @@ Write the behaviors into the file once the user approves the full list in step 1
 <test code>
 ```
 
-The `<layer>` line appears only under To draft. Cases under Covered and Delete hold no code.
+The `<layer>` line appears only under To draft. Items under Update, Delete and Covered hold no code.
 
 ## Steps
 
@@ -62,11 +62,11 @@ Finish each step for every behavior before starting the next step.
    Sort the cases into groups, leaving out the empty ones:
 
    - **To draft**: new cases, grouped by the layer they run at.
-   - **Update**: existing tests that a changed or removed behavior breaks, each with the change it needs.
-   - **Delete**: existing tests that test a removed behavior.
+   - **Update**: changes that existing tests need because a changed or removed behavior breaks them. Write one item per change, and name the tests it touches by what they cover.
+   - **Delete**: existing tests that test a removed behavior. Write one item per removed behavior, and name the tests by what they cover.
    - **Covered**: cases an existing test already catches, each naming that test.
 
-   Cases under To draft and Update are the cases to draft. Number the cases across the groups.
+   Cases under To draft are the cases to draft. Number the items across the groups.
 
    ```
    ### To draft
@@ -74,10 +74,10 @@ Finish each step for every behavior before starting the next step.
    <n>. Given <state>, when <action>, then <outcome>.
 
    ### Update
-   <n>. `<test>`: <the change it needs>
+   <n>. <change> in <the tests it touches>.
 
    ### Delete
-   <n>. `<test>`
+   <n>. Delete the tests for <removed behavior>.
 
    ### Covered
    <n>. Given <state>, when <action>, then <outcome>. Covered by `<test>`.
