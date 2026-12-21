@@ -14,7 +14,7 @@ If no plan was given, reply "No plan given: pass a path, URL or the plan text." 
 
 1. Load the `writing-tests` skill. Its rules apply to every behavior, case and test below.
 2. Study the system where the plan touches it: its architecture, modules, data flow and the boundaries between them; what its existing tests cover; and how the project tests, from framework and layers to helpers and conventions. This step is done when you have read every part of the system the plan touches, along with its callers and its tests.
-3. If `$file` was given, read it and resume: behaviors with neither cases nor a nothing-to-draft line resume at step 2, and cases to draft that hold no code resume at step 3. Otherwise create a file in the system temp directory and give the user its path.
+3. If `$file` was given, read it and resume: behaviors with neither cases nor a nothing-to-draft line resume at step 2, and behaviors whose cases to draft hold no code resume at step 3. Otherwise create a file in the system temp directory and give the user its path.
 
 ## The file
 
@@ -34,7 +34,7 @@ The `<layer>` line appears only under To draft. Items under Update and Delete ho
 
 ## Steps
 
-Finish each step for every behavior before starting the next step.
+Finish steps 1 and 2 for every behavior before starting step 3. Then take one behavior at a time through steps 3 and 4, finishing its code before sketching the next behavior's cases. Behaviors with no cases to draft skip steps 3 and 4.
 
 1. **Behaviors.** List what the plan adds, changes or removes, as seen by whoever the change serves: the end user of an app, the caller of a library, the agent or person running a skill. Write each behavior as one sentence about what that user sees happen. Include the behaviors the plan implies as well as those it states. If the plan yields no behaviors, say so and stop.
 
@@ -85,7 +85,7 @@ Finish each step for every behavior before starting the next step.
    Nothing to draft: the tests for <feature or module> catch this behavior.
    ```
 
-3. **Sketches.** For each case to draft, read the code under test and its existing tests, then sketch the test's Arrange, Act and Assert, naming the real fixtures, calls and checks. The user approves each case's sketch.
+3. **Sketches.** For each of the behavior's cases to draft, read the code under test and its existing tests, then sketch the test's Arrange, Act and Assert, naming the real fixtures, calls and checks. Show all the behavior's sketches in one message. The user approves them as one batch. After any change, show the whole batch again.
 
    ```
    <n>. <case>
@@ -94,7 +94,7 @@ Finish each step for every behavior before starting the next step.
       - Assert: <the exact checks>
    ```
 
-4. **Code.** For each case to draft, write the test from its approved sketch in the project's language and test framework. Show a new test in full, and an updated test as a `diff`. The user approves each case's code.
+4. **Code.** For each of the behavior's approved sketches, write the test in the project's language and test framework. Show all the behavior's tests in one message: a new test in full, and an updated test as a `diff`. The user approves them as one batch. After any change, show the whole batch again. Once the user approves the batch, write its tests into the file.
 
    ````
    <n>. <case>
