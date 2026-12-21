@@ -62,8 +62,8 @@ Finish each step for every behavior before starting the next step.
    Sort the cases into groups, leaving out the empty ones:
 
    - **To draft**: new cases, grouped by the layer they run at.
-   - **Update**: changes that existing tests need because a changed or removed behavior breaks them. Write one item per change, and name the tests it touches by what they cover.
-   - **Delete**: existing tests that test a removed behavior. Write one item per removed behavior, and name the tests by what they cover.
+   - **Update**: existing tests that a changed or removed behavior breaks. Write one item per behavior: a one-sentence summary of the change the tests need and the feature or module they test. Whoever makes the change finds the fixtures, helpers and files it touches, so the summary leaves them out.
+   - **Delete**: existing tests that test a removed behavior. Write one item per removed behavior, naming the feature or module the tests cover.
    - **Covered**: cases an existing test already catches, each naming that test.
 
    Cases under To draft are the cases to draft. Number the items across the groups.
@@ -74,7 +74,7 @@ Finish each step for every behavior before starting the next step.
    <n>. Given <state>, when <action>, then <outcome>.
 
    ### Update
-   <n>. <change> in <the tests it touches>.
+   <n>. <change> in the tests for <feature or module>.
 
    ### Delete
    <n>. Delete the tests for <removed behavior>.
