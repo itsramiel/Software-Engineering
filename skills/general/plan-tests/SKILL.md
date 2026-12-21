@@ -8,6 +8,8 @@ argument-hint: "[plan] [file to resume]"
 
 Turn the plan at `$plan` into drafted tests, from the top down: behaviors, then each behavior's cases, then each case's test. The user approves every step before the next one starts.
 
+Each sketch and each piece of code covers the test alone. Whoever moves the tests into the repo picks their files, imports and suites, so sketches and code leave those out.
+
 If no plan was given, reply "No plan given: pass a path, URL or the plan text." and stop.
 
 ## Setup
@@ -94,13 +96,17 @@ Finish steps 1 and 2 for every behavior before starting step 3. Then take one be
       - Assert: <the exact checks>
    ```
 
-4. **Code.** For each of the behavior's approved sketches, write the test in the project's language and test framework. Show all the behavior's tests in one message: a new test in full, and an updated test as a `diff`. The user approves them as one batch. After any change, show the whole batch again. Once the user approves the batch, write its tests into the file.
+4. **Code.** For each of the behavior's approved sketches, write the test in the project's language and test framework. Show all the behavior's tests in one message: a new test's code, and an updated test as a `diff`. The user approves them as one batch. After any change, show the whole batch again. Once the user approves the batch, write its tests into the file.
+
+   If a test calls a helper, fixture or stub that doesn't exist yet, show its code in a second block below the test. Show each helper once, with the first case that uses it. Later cases call it by name.
 
    ````
    <n>. <case>
-      `<test file path>`
       ```<language or diff>
       <test code>
+      ```
+      ```<language>
+      <new helper code>
       ```
    ````
 
