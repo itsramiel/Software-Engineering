@@ -18,12 +18,12 @@ If no plan was given, reply "No plan given: pass a path, URL or the plan text." 
 
 ## The file
 
-Write each item into the file as soon as the user approves it. The file keeps the groups the user reviewed, in this outline, and holds nothing else.
+Write the behaviors into the file once the user approves the full list in step 1, and every later item as soon as the user approves it. The file keeps the groups the user reviewed, in this outline, and holds nothing else.
 
 ```
-## <area>
+## <a>. <area>
 **<kind>**
-### <n>. <behavior>
+### <b>. <behavior>
 **<group>**
 **<layer>**
 #### <case>
@@ -36,20 +36,26 @@ The `<layer>` line appears only under To draft. Cases under Covered and Delete h
 
 Finish each step for every behavior before starting the next step.
 
-1. **Behaviors.** List what the plan adds, changes or removes, as seen by whoever the change serves: the end user of an app, the caller of a library, the agent or person running a skill. Write each behavior as one sentence about what that user sees happen. Include the behaviors the plan implies as well as those it states. If the plan yields no behaviors, say so and stop. The user approves the whole list.
+1. **Behaviors.** List what the plan adds, changes or removes, as seen by whoever the change serves: the end user of an app, the caller of a library, the agent or person running a skill. Write each behavior as one sentence about what that user sees happen. Include the behaviors the plan implies as well as those it states. If the plan yields no behaviors, say so and stop.
 
-   Group the behaviors by area, and split each area into New, Changed and Removed, leaving out the kinds an area lacks. Number the behaviors across the whole list. Give each changed or removed behavior a `Today:` line that says what happens before the plan.
+   Group the behaviors by area, and split each area into New, Changed and Removed, leaving out the kinds an area lacks. Order the areas so that each comes before any area whose behaviors depend on it. Number the areas, and number the behaviors from 1 within each area. When text names a behavior away from its area's heading, write it as `<a>.<b>`, such as `3.1`. Give each changed or removed behavior a `Today:` line that says what happens before the plan.
 
    ```
-   **<area>**
+   **<a>. <area>**
 
    New
-   <n>. <behavior>
+   <b>. <behavior>
 
    Changed
-   <n>. <behavior>
+   <b>. <behavior>
       - Today: <what happens before the plan>
    ```
+
+   Find every behavior before showing any. Then take the user through the list in three stages:
+
+   1. **Outline.** Show each area's number, name and behavior count, and why the areas come in this order. The user approves the areas.
+   2. **Areas.** Show one area per message, in the format above. The user approves each area before the next. When an answer changes an approved area, edit and renumber that area, and show its changed behaviors in the next message for approval.
+   3. **Full list.** Show every area in the format above. Once the user approves it, write it into the file.
 
 2. **Cases.** For each behavior in turn, list the cases that test it. Write each case as one line: given a state, when an action happens, then an outcome. Draw cases from the ways the behavior can fail, whether or not the plan names them. Give each case its own reason to fail, so no two cases catch the same bug. The user approves each behavior's cases before the next behavior.
 
