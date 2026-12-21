@@ -14,7 +14,7 @@ If no plan was given, reply "No plan given: pass a path, URL or the plan text." 
 
 1. Load the `writing-tests` skill. Its rules apply to every behavior, case and test below.
 2. Study the system where the plan touches it: its architecture, modules, data flow and the boundaries between them; what its existing tests cover; and how the project tests, from framework and layers to helpers and conventions. This step is done when you have read every part of the system the plan touches, along with its callers and its tests.
-3. If `$file` was given, read it and resume: behaviors without cases resume at step 2, and cases to draft that hold no code resume at step 3. Otherwise create a file in the system temp directory and give the user its path.
+3. If `$file` was given, read it and resume: behaviors with neither cases nor a nothing-to-draft line resume at step 2, and cases to draft that hold no code resume at step 3. Otherwise create a file in the system temp directory and give the user its path.
 
 ## The file
 
@@ -30,7 +30,7 @@ Write the behaviors into the file once the user approves the full list in step 1
 <test code>
 ```
 
-The `<layer>` line appears only under To draft. Items under Update, Delete and Covered hold no code.
+The `<layer>` line appears only under To draft. Items under Update and Delete hold no code. A behavior with nothing to draft holds its nothing-to-draft line in place of groups.
 
 ## Steps
 
@@ -57,16 +57,17 @@ Finish each step for every behavior before starting the next step.
    2. **Areas.** Show one area per message, in the format above. The user approves each area before the next. When an answer changes an approved area, edit and renumber that area, and show its changed behaviors in the next message for approval.
    3. **Full list.** Show every area in the format above. Once the user approves it, write it into the file.
 
-2. **Cases.** For each behavior in turn, list the cases that test it. Write each case as one line: given a state, when an action happens, then an outcome. Draw cases from the ways the behavior can fail, whether or not the plan names them. Give each case its own reason to fail, so no two cases catch the same bug. The user approves each behavior's cases before the next behavior.
+2. **Cases.** For each behavior in turn, list the cases that test it. Write each case as one line: given a state, when an action happens, then an outcome. Draw cases from the ways the behavior can fail, whether or not the plan names them. Give each case its own reason to fail, so no two cases catch the same bug. List only cases that no existing test catches. The user approves each behavior's cases before the next behavior.
 
    Sort the cases into groups, leaving out the empty ones:
 
    - **To draft**: new cases, grouped by the layer they run at.
    - **Update**: existing tests that a changed or removed behavior breaks. Write one item per behavior: a one-sentence summary of the change the tests need and the feature or module they test. Whoever makes the change finds the fixtures, helpers and files it touches, so the summary leaves them out.
    - **Delete**: existing tests that test a removed behavior. Write one item per removed behavior, naming the feature or module the tests cover.
-   - **Covered**: cases an existing test already catches, each naming that test.
 
    Cases under To draft are the cases to draft. Number the items across the groups.
+
+   When every group is empty, show the nothing-to-draft line instead, naming the feature or module whose tests catch the behavior. The user approves it like a list of cases.
 
    ```
    ### To draft
@@ -78,9 +79,10 @@ Finish each step for every behavior before starting the next step.
 
    ### Delete
    <n>. Delete the tests for <removed behavior>.
+   ```
 
-   ### Covered
-   <n>. Given <state>, when <action>, then <outcome>. Covered by `<test>`.
+   ```
+   Nothing to draft: the tests for <feature or module> catch this behavior.
    ```
 
 3. **Sketches.** For each case to draft, read the code under test and its existing tests, then sketch the test's Arrange, Act and Assert, naming the real fixtures, calls and checks. The user approves each case's sketch.
