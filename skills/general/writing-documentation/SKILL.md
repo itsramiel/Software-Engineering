@@ -1,6 +1,6 @@
 ---
 name: writing-documentation
-description: "Provides guidelines for writing technical text. Use whenever drafting text read outside this chat, by anyone including the user later: anything posted, committed or saved to a file, or a draft of it shown in a reply. Load it even when another skill already gives rules for the text, as it adds to them."
+description: "Provides guidelines for writing technical text. Use whenever drafting or revising text read outside this chat, by anyone including the user later: anything posted, committed or saved to a file, or a draft of it shown in a reply. Load it even when another skill already gives rules for the text, as it adds to them."
 ---
 
 This style guide provides editorial guidelines for writing clear and consistent technical documentation for an audience of software developers and other technical practitioners.
@@ -10,7 +10,8 @@ This style guide provides editorial guidelines for writing clear and consistent 
 [Active Voice](#active-voice)\
 [Avoid excessive claims](#avoid-excessive-claims)\
 [Timeless documentation](#timeless-documentation)\
-[Write edits as the current state](#write-edits-as-the-current-state)\
+[Rewrite the passage a change affects](#rewrite-the-passage-a-change-affects)\
+[Don't refer to the old text](#dont-refer-to-the-old-text)\
 [One idea per paragraph](#one-idea-per-paragraph)
 
 ## Anthropomorphism
@@ -92,7 +93,36 @@ Not Recommended: The following command-line options aren't currently supported:
 Recommended: The emulator supports the following filters:\
 Not Recommended: The emulator now supports the following filters:
 
-## Write edits as the current state
+## Rewrite the passage a change affects
+
+A revised text reads as if it was written in one go, with the change known from the start. The change decides what the text says. It is not a piece of text to insert.
+
+Compare the change with the points the text already makes, then choose how far to edit:
+
+- **Edit in place** when the change corrects a detail or adds a point that stands alone.
+- **Rewrite the passage** when the change alters, limits, overlaps or contradicts an existing point. Take the smallest passage that holds every affected point: a paragraph, a section, or the whole document when its main idea changes. Write it again from its points and the change, with a fresh choice of order, paragraphs and sentences.
+
+Then read the rest of the document. Fix every statement, example, heading and summary that the change makes wrong or redundant.
+
+A rewrite keeps the meaning. Points can move, merge or take new words. The rewrite is done when the new passage holds every point of the old passage and of the change, except the points the change removes or replaces, and adds no others.
+
+For example, take this passage:
+
+> The client retries a failed request up to three times. It waits one second between attempts. If the last attempt fails, it returns the error to the caller.
+
+The change: the client retries only requests that are safe to repeat, such as `GET`.
+
+Recommended:
+
+> The client retries a failed request only if the request is safe to repeat, such as a `GET`. It tries up to three more times, one second apart, and returns the error to the caller if the last attempt fails. For any other request, it returns the error at once.
+
+Not recommended:
+
+> The client retries a failed request up to three times. It waits one second between attempts. If the last attempt fails, it returns the error to the caller. Only requests that are safe to repeat, such as `GET`, are retried. Other requests return the error at once.
+
+Both versions are accurate. In the second, the first sentence covers every request until the fourth one limits it.
+
+## Don't refer to the old text
 
 When you correct documentation, write the new text as if it had always said that. The reader sees only the current version. They don't know what the old text claimed, and they don't need to.
 
