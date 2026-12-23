@@ -1,9 +1,10 @@
 ---
-name: grilling
-description: Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.
+name: align
+description: Asks the user questions about a plan, decision or idea until both share an understanding.
+disable-model-invocation: true
 ---
 
-Interview the user relentlessly until you reach a shared understanding. Map this as a **design tree**: every decision branches into the decisions that hang off it.
+Ask the user questions until you reach a shared understanding. Map this as a **design tree**: every decision branches into the decisions that hang off it.
 
 Work the tree in **rounds**. A question's **prerequisites** are the open decisions that could change its answer. The **frontier** is every decision whose prerequisites are already settled. Asking a question sooner pulls the user off the topic at hand, wastes their effort, and locks them into choices they'll want to undo. Ask the whole frontier in one round: number each question and give your recommended answer. Then wait for the user's answers before the next round.
 
