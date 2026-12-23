@@ -19,8 +19,7 @@
 - [Plan Tests](skills/general/plan-tests): turns a plan into drafted tests: behaviors, then cases, then code.
 - [Plan Verification](skills/general/plan-verification): plans how an agent will show that finished work does what it promised.
 - [Explain From Scratch](skills/general/explain-from-scratch): explains a target from scratch.
-- [Grilling](skills/general/grilling): interviews the user about a plan in rounds of questions (forked from [mattpocock/skills](https://github.com/mattpocock/skills)).
-- [Grill Me](skills/general/grill-me): starts a grilling session on request (forked from [mattpocock/skills](https://github.com/mattpocock/skills)).
+- [Align](skills/general/align): asks the user questions in rounds until both share an understanding (forked from [mattpocock/skills](https://github.com/mattpocock/skills)).
 - [Visualizing](skills/general/visualizing): draws visuals to make a point clear (forked from [humanlayer/skills](https://github.com/humanlayer/skills)).
 - [Show Me](skills/general/show-me): shows the current topic as visuals on request.
 
