@@ -18,6 +18,7 @@
 - [Plan Level](skills/general/plan-level): defines the levels of a technical plan: approach, design and implementation.
 - [Plan Tests](skills/general/plan-tests): turns a plan into drafted tests: behaviors, then cases, then code.
 - [Plan Verification](skills/general/plan-verification): plans how an agent will show that finished work does what it promised.
+- [Implementation Review](skills/general/implementation-review): reviews finished code against its plan, and for bugs, side effects, fit and tests.
 - [Explain From Scratch](skills/general/explain-from-scratch): explains a target from scratch.
 - [Align](skills/general/align): asks the user questions in rounds until both share an understanding (forked from [mattpocock/skills](https://github.com/mattpocock/skills)).
 - [Visualizing](skills/general/visualizing): draws visuals to make a point clear (forked from [humanlayer/skills](https://github.com/humanlayer/skills)).
