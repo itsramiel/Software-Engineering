@@ -18,3 +18,5 @@ jobs:
         run: ruby scripts/test/check_skill_frontmatter_test.rb
       - name: Check skill frontmatter
         run: ruby scripts/check-skill-frontmatter.rb
+      - name: Check repo-only skill frontmatter
+        run: ruby scripts/check-skill-frontmatter.rb .agents/skills
