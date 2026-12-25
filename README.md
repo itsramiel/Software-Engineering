@@ -14,6 +14,7 @@
 - [Report](skills/general/report): reports a target as it is.
 - [RCA](skills/general/rca): performs a root cause analysis on a target.
 - [Step Back](skills/general/step-back): says how a target should ideally behave, once its cause is known.
+- [To Plan](skills/general/to-plan): turns a shared understanding into a written plan, or edits an existing one.
 - [Plan Review](skills/general/plan-review): reviews a plan at one level: approach, design or implementation.
 - [Plan Level](skills/general/plan-level): defines the levels of a technical plan: approach, design and implementation.
 - [Plan Tests](skills/general/plan-tests): turns a plan into drafted tests: behaviors, then cases, then code.
