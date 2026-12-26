@@ -1,10 +1,20 @@
 # Software Engineering
 
+- [Global Rules](#global-rules)
+- [Skills](#skills)
+  - [General](#general)
+  - [Android](#android)
+  - [Apple](#apple)
+  - [GitHub](#github)
+- [Architecture Decision Records](#architecture-decision-records)
+
 ## Global Rules
 
 - [Global CLAUDE.md](claude-md): the source of `~/.claude/CLAUDE.md`, with rules for every project.
 
-## General
+## Skills
+
+### General
 
 - [Writing Code](skills/general/writing-code): covers writing code standards.
 - [Writing Tests](skills/general/writing-tests): covers writing tests standards.
@@ -25,15 +35,19 @@
 - [Visualizing](skills/general/visualizing): draws visuals to make a point clear (forked from [humanlayer/skills](https://github.com/humanlayer/skills)).
 - [Show Me](skills/general/show-me): shows the current topic as visuals on request.
 
-## Android
+### Android
 
 - [Disable Stylus Handwriting](skills/android/disable-stylus-handwriting): brings up the full on-screen keyboard on Android emulators.
 
-## Apple
+### Apple
 
 - [HealthKit Query Anchor](skills/apple/healthkit-query-anchor): explains how HealthKit query anchors work.
 
-## GitHub
+### GitHub
 
 - [gh Attachments](skills/github/gh-attachments): attaches images and videos to issues, PRs and comments with `gh`.
 - [PR](skills/github/pr): covers writing PR descriptions.
+
+## Architecture Decision Records
+
+- [ADRs](docs/adr): the decisions behind this repo that need an explanation, and when and how to record one.
