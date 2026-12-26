@@ -17,6 +17,9 @@
 ### General
 
 - [Writing Code](skills/general/writing-code): covers writing code standards.
+- [Code Comments](skills/general/code-comments): documents a code change: the coding agent proposes what to document, and separate agents filter the proposals and write the comments.
+- [Code Comments Filter](skills/general/code-comments-filter): filters the proposed comments, as a step of Code Comments.
+- [Code Comments Writer](skills/general/code-comments-writer): writes the comments the filter kept, as a step of Code Comments.
 - [Writing Tests](skills/general/writing-tests): covers writing tests standards.
 - [Writing Documentation](skills/general/writing-documentation): covers writing technical documentation.
 - [Writing From Conversation](skills/general/writing-from-conversation): writes for a cold reader who never saw the conversation.
