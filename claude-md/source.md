@@ -61,7 +61,7 @@ Check what's already there before acting — whether investigating, understandin
 ## Memory Boundaries
 
 - Knowledge lives in version-controlled, team-visible locations.
-- Project knowledge (decisions, conventions, rationale) → repo files (ADRs, project `CLAUDE.md`, `README.md`, inline comments).
+- Project knowledge (decisions, conventions, rationale) → repo files.
 - Personal preferences (workflow, communication style) → global `~/.claude/CLAUDE.md`.
 - When asked to remember something, suggest the right explicit location.
 
