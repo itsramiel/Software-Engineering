@@ -22,7 +22,7 @@ Format a round like so:
 ➡️ <your recommended answer>
 ```
 
-Word each question so "yes" accepts your recommended answer.
+Each question asks for one decision, and its recommended answer settles only that one. Word the question so that "yes" accepts the whole answer. If the user could accept one part and reject another, the parts are separate decisions: put each in the design tree as its own question, and ask it once it's on the frontier.
 
 Each round the user answers reshapes the tree: settled decisions push the frontier outward. Recompute the frontier and ask the next round.
 
