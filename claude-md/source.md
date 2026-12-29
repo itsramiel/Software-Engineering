@@ -32,11 +32,20 @@ A question is not an instruction. Answer what's asked — don't treat it as a co
 
 Check what's already there before acting — whether investigating, understanding, or proposing:
 
-- In this project (code, docs, configs, conventions).
+- In this project (code, docs, configs, written rules).
 - In the tools in use (built-in features, native capabilities).
 - In the broader ecosystem (libraries, patterns, prior art).
 - Note what you found.
 - When proposing a solution, note why you chose or rejected each option.
+
+## Reason, Not Precedent
+
+Have a reason for how you do something. Earlier work shows what someone did, not that it was right, so "it was done this way before" is not a reason.
+
+- Work from what the task needs and what you know or can find out about doing it well.
+- A written standard is a reason: follow templates and project rules.
+- Search existing work for facts: what already exists, what a change must work with, why a choice was made. Don't search it for a model to copy.
+- Judge an example you come across by what it would do for this task.
 
 ## Accuracy
 
