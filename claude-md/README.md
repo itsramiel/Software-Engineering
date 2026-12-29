@@ -16,7 +16,7 @@ Used consistently across `source.md`, `docs/guardrails.md`, and this README:
 Short behavioral principles organized by theme:
 
 - **Interpretation** — how to read user input (when a question is a question, when a confirmed design isn't a green light).
-- **Action discipline** — pre-action thinking, design-fit checks, research habits.
+- **Action discipline** — pre-action thinking, design-fit checks, research habits, deciding by reasons.
 - **Verification** — checking claims and work, and fixing causes, not symptoms.
 - **Collaboration** — where knowledge lives (memory boundaries).
 - **Writing** — word choice, voice, and when to use tables.

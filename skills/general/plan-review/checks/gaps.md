@@ -5,7 +5,7 @@ A **gap** is a fact the plan misses that breaks what its level has to show: a re
 Places to look, as far as the level reaches:
 
 - Requirements and the limits of the systems involved.
-- Project rules and decisions: `AGENTS.md`, `CLAUDE.md`, `README.md`, `CONTEXT.md`, ADRs, and the conventions of nearby code.
+- Project rules and decisions: `AGENTS.md`, `CLAUDE.md`, `README.md`, `CONTEXT.md`, and ADRs.
 - Existing code that already does what the plan builds, and the callers, users and tests of what it changes.
 - Edge cases and failure paths.
 
